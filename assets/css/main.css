@@ -49,6 +49,37 @@
 		-webkit-text-size-adjust: none;
 	}
 
+/* Custom Content */
+
+	.feature-list {
+		margin: 1.5em 0 0 0;
+		padding-left: 1.25em;
+		list-style: disc;
+		color: rgba(255, 255, 255, 0.85);
+	}
+
+	.feature-list li {
+		margin-bottom: 0.5em;
+		line-height: 1.6;
+	}
+
+	.badge-group {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.75em;
+		margin-top: 1.5em;
+	}
+
+	.badge {
+		background: rgba(255, 255, 255, 0.15);
+		border: 1px solid rgba(255, 255, 255, 0.35);
+		border-radius: 999px;
+		padding: 0.45em 1.1em;
+		font-size: 0.85em;
+		letter-spacing: 0.05em;
+		text-transform: uppercase;
+	}
+
 /* Box Model */
 
 	*, *:before, *:after {
